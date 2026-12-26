@@ -48,8 +48,3 @@ tool picks up from the NTLM hash onward.
 
 Python 3.8+, `pycryptodome`, `impacket` (0.13+ for the DPAPI master-key API).
 
-## Notes
-
-Developed for MSc Digital Forensics casework. AI-assisted development; each
-stage's output cross-validated (P×Q==N key check, master-key SHA-1 match,
-plaintext sanity) before the next stage ran.
