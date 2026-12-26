@@ -20,9 +20,6 @@ Subcommands:
 Dependencies: pycryptodome; impacket only for `masterkey`.
 Read-only against all inputs. Assumptions are documented in README.md —
 verify each intermediate value against the artefacts, never trust silently.
-
-Developed for MSc DFIR casework; the chain was validated end to end on a
-training exhibit before reliance (author taunt plaintext as known-answer).
 """
 
 import argparse
