@@ -58,6 +58,4 @@ fails the verifier long before any plaintext is trusted.
 Python 3.8+, `olefile` (for OLE container parsing). RC4 implemented inline —
 no other crypto dependency.
 
-## Notes
-
 
