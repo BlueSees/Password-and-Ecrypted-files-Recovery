@@ -20,11 +20,7 @@ directly — no password needed. Feed it here:
 Outputs the decrypted table stream and the decrypted WordDocument text region
 (full OLE repatching is out of scope; see README for the validation route).
 Read-only against the source. Requires: olefile (pip install olefile).
-
-Developed for MSc DFIR casework; pipeline validated byte-identical against a
-password-based decryption before reliance.
 """
-
 import argparse
 import hashlib
 import struct
