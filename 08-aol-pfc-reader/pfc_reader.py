@@ -21,9 +21,6 @@ What it deliberately does NOT do:
 Usage:
   python3 pfc_reader.py mailbox.pfc --out locator_map.txt --csv runs.csv
   python3 pfc_reader.py idtheftdude --min-len 6
-
-Developed for MSc DFIR casework; output cross-checked against Sysinternals
-strings and manual hex inspection before reliance.
 """
 
 import argparse
