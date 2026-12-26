@@ -1,4 +1,4 @@
-# aol-pfc-reader
+# pfc-reader Sample file (AOL)
 
 Standard-library parser/locator for AOL Personal Filing Cabinet (`.pfc`) files.
 PFC containers hold the AOL mail store and address book of a legacy AOL
